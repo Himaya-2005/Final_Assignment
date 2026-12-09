@@ -93,20 +93,6 @@ with col2:
 
 st.divider()
 
-col7, col8 = st.columns(2)
-with col7:
-    income_total = st.session_state.transactions[
-        st.session_state.transactions["Transaction Type"] == "Income"]["Amount"].sum()
-    st.metric(f"Total Income (€)",income_total)
-
-with col8:
-    expense_total = st.session_state.transactions[
-        st.session_state.transactions["Transaction Type"] == "Expense"]["Amount"].sum()
-    st.metric("Total Expenses (€)",expense_total)
-
-remaining_balance = income_total - expense_total
-st.metric("Remaining Balance (€)",remaining_balance)
-
 st.subheader("🕒 Recent Transaction History")
 
 st.dataframe(st.session_state.transactions,use_container_width=True)
