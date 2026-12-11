@@ -1,6 +1,6 @@
-# Add the imports
 import streamlit as st
 import pandas as pd
+
 
 try:
     st.session_state.transactions = pd.read_json("transactions.json",
@@ -55,7 +55,7 @@ with col1:
                                                       orient = "records")
                 st.success("TRANSACTION ADDED ✔")
 
-with col2:
+with ((col2)):
     with st.container (border=True):
         expense_subheading = st.subheader("➖ Add Expense")
         col5, col6 = st.columns(2)
@@ -75,8 +75,8 @@ with col2:
                 st.error("UNFORTUNATELY, TRANSACTION COULD NOT BE ADDED, "
                      "PLEASE CHECK THE ENTERED INFORMATION ⛔")
             elif not expense_description:
-                st.error("UNFORTUNATELY, TRANSACTION COULD NOT BE ADDED, "
-                     "PLEASE CHECK THE ENTERED INFORMATION ⛔")
+                st.error("UNFORTUNATELY, TRANSACTION COULD NOT BE ADDED,"
+                         "PLEASE CHECK THE ENTERED INFORMATION ⛔")
             else:
                 new_expense = pd.DataFrame({
                     'Date': [expense_date.strftime("%Y-%m-%d")],
@@ -96,6 +96,32 @@ st.divider()
 st.subheader("🕒 Recent Transaction History")
 
 st.dataframe(st.session_state.transactions,use_container_width=True)
+
+st.divider()
+
+st.subheader("🗑️ Delete Transactions")
+
+transaction_entries = []
+
+with st.container(border=True):
+    for index,row in st.session_state.transactions.iterrows():
+        transaction_entry = (f"{row['Date']} - "
+                             f"{row['Transaction Type']} - "
+                             f"{row['Category']} - "
+                             f"€{row['Amount']} - "
+                             f"{row['Description']}")
+        transaction_entries.append(transaction_entry)
+
+    delete_transaction = st.selectbox("Transactions To Delete",
+                                  transaction_entries)
+
+    if st.button("Delete Transaction"):
+        delete_index = transaction_entries.index(delete_transaction)
+        st.session_state.transactions = (st.session_state.transactions.drop(delete_index))
+        st.session_state.transactions.to_json("transactions.json",orient="records")
+        st.rerun()
+
+
 
 
 
