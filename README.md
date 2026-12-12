@@ -13,11 +13,51 @@ My Finance Manager is a GUI-based application that helps users to manage their d
 ## Technologies Used:
 | Technology | Purpose
 |------------|----------|
-| Python | Main Programming Language
-|Streamlit|Graphical User Interface (GUI) Application|
-|Pandas|Data Storage|
-|Matplotlib|Data Visualisation|
-|Seaborn|Color Palette For Data Visualisation|
-|JSON|Data Storage|
+| Python     | Main Programming Language
+| Streamlit  |Graphical User Interface (GUI) Application|
+| Pandas     |Data Storage|
+| Matplotlib |Data Visualisation|
+| Seaborn    |Color Palette For Data Visualisation|
+| JSON       |Data Storage|
 
-## 
+## Project Structure
+
+## Usage Instructions 
+
+Dashboard
+
+1. Open the DASHBOARD page
+2. Check out the total income, expenses and remaining balance
+3. Check out the data visualisations on income and expense distribution
+4. Set a monthly budget and save the budget
+
+Transactions 
+
+1. Open the TRANSACTIONS page
+2. Add income and expense transactions with the required details 
+3. Then save the transactions
+4. View the recent transaction history
+5. Delete transactions using the dropdown if needed
+
+Budget Planner
+
+1. Set monthly budget by entering the required details
+2. Click "Add" button to save 
+3. View the recent monthly budget entries 
+4. Delete any entry if needed by clicking on "🗑️"
+
+## Data Storage
+
+The project relies on JSON files to store the data
+- budget_tracker.json - This file stores the monthly budget limit which the user sets in the dashboard 
+  page(Dashboard.py)
+- transactions.json - This file stores the income and expense transactions from transactions page
+  (1_Transactions.py)
+- budget.json - This file stores the entries on allocated money for different types of expenditure 
+  which the users enters from Budget Planner page(2_Budget_Planner.py)
+
+## Author 
+Himaya Akarsha Saparamadu
+
+## This project was created as the final assignment of Software Development Tools and 
+## Introduction To Programming courses.
