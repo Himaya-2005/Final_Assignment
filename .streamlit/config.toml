@@ -1,0 +1,10 @@
+# Design the GUI-based application
+
+[theme]
+base = "light"
+backgroundColor = "#edede9"
+font = "Serif"
+
+[theme.sidebar]
+backgroundColor = "#dedbd2"
+font = "Serif"
