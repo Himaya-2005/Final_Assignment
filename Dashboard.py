@@ -7,7 +7,7 @@ import json
 
 # Set the page title, icon and layout
 st.set_page_config(
-    page_title="My Expense Tracker",
+    page_title="My Finance Manager",
     page_icon="💵",
     layout="wide")
 
