@@ -14,7 +14,7 @@ st.set_page_config(
 # Use of TRY and EXCEPT statements for error handling
 # TRY STATEMENT => Try to read the data from the JSON file if it exists
 try:
-    transactions = pd.read_json("data/transactions.json")
+    transactions = pd.read_json("transactions.json")
 # EXCEPT STATEMENT => If it does not exist,
 # create a DataFrame with the given column names
 except:
@@ -66,13 +66,15 @@ with col3:
 
         # Create a pie chart using matplotlib-module for income distribution
         fig,ax = plt.subplots()
+
         # Specify the amounts,labels,colors,autopct(percentages)
         # and font size to design the pie chart
-        plt.pie (income_amounts,
-                 labels=income_labels,
-                 colors=income_colors,
-                 autopct="%1.1f%%",
-                 textprops={'fontsize':6})
+        plt.pie(income_amounts,
+                labels=income_labels,
+                colors=income_colors,
+                autopct="%1.1f%%",
+                textprops={'fontsize':6})
+
         # Display the chart in GUI-based application
         st.pyplot(fig)
 
@@ -86,6 +88,7 @@ with col4:
         expense_data = transactions[transactions["Transaction Type"] == "Expense"]
         # Group the expense transactions based on their categories
         expense_categories = expense_data.groupby("Category")["Amount"].sum()
+
         # Get the category names
         expense_labels = expense_categories.index
         # Get the amounts of the categories
