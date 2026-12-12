@@ -1,4 +1,4 @@
-# Personal Finance Tracker
+# My Finance Manager
 
 My Finance Manager is a GUI-based application that helps users to manage their daily finances by allowing them to track their incomes and expenses. It also allows users to plan their budgets and set limits on their monthly budgets. Additionally, the application visually showcases the monthly expenditure distribution and earning distribution using appealing data visualisations which further assists users to understand their expenses.
 
