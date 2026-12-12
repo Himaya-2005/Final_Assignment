@@ -11,3 +11,5 @@ My Finance Manager is a GUI-based application that helps users to manage their d
 - Allow to delete transactions if needed
 
 ## Technologies Used:
+| Technology | Purpose
+| Python | Main Programming Language
