@@ -14,7 +14,7 @@ st.set_page_config(
 # Use of TRY and EXCEPT statements for error handling
 # TRY STATEMENT => Try to read the data from the JSON file if it exists
 try:
-    transactions = pd.read_json("transactions.json")
+    transactions = pd.read_json("data/transactions.json")
 # EXCEPT STATEMENT => If it does not exist,
 # create a DataFrame with the given column names
 except:
@@ -115,7 +115,7 @@ st.subheader("🔍 Budget Tracker")
 # TRY STATEMENT => Open and read the JSON file
 # and load the data from the file
 try:
-    with open("budget_tracker.json", "r") as file:
+    with open("data/budget_tracker.json", "r") as file:
         budget_tracker = json.load(file)
 # EXCEPT STATEMENT => If the file does not exist, set the monthly budget as 100
 except:
@@ -131,7 +131,7 @@ with st.container(border=True):
     # open the file would be in WRITE mode.
     # Then the entered budget would be saved in the file
     if st.button("Save Budget"):
-        with open("budget_tracker.json","w")as file:
+        with open("data/budget_tracker.json", "w")as file:
             json.dump(budget_tracker,file)
 
     # Now, calculate the percentage of monthly budget that has been spent
