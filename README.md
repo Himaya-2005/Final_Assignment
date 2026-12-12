@@ -1,6 +1,6 @@
 # Personal Finance Tracker
 
-My Finance Manager is a GUI-based application that helps users to manage their daily spendings by allowing them to track their incomes and expenses. It also allow users to plan their budgets and set limits on their monthly budgets. The application also visually showcase the monthly expenditures and earnings using appealing data visualisations which further assists users to understand their expenses.
+My Finance Manager is a GUI-based application that helps users to manage their daily finances by allowing them to track their incomes and expenses. It also allows users to plan their budgets and set limits on their monthly budgets. Additionally, the application visually showcases the monthly expenditure distribution and earning distribution using appealing data visualisations which further assists users to understand their expenses.
 
 ## Features of the application:
 - Present the total income, expenses and the remaining balance
@@ -28,6 +28,7 @@ Final_Assignment
 ├── Dashboard.py
 ├── README.md
 ├── requirements.txt
+├── .gitignore
 │
 ├── data
 │   ├── transactions.json
@@ -44,14 +45,14 @@ Final_Assignment
 
 ## Usage Instructions 
 
-Dashboard
+### Dashboard
 
 1. Open the DASHBOARD page
 2. Check out the total income, expenses and remaining balance
 3. Check out the data visualisations on income and expense distribution
 4. Set a monthly budget and save the budget
 
-Transactions 
+### Transactions 
 
 1. Open the TRANSACTIONS page
 2. Add income and expense transactions with the required details 
@@ -59,7 +60,7 @@ Transactions
 4. View the recent transaction history
 5. Delete transactions using the dropdown if needed
 
-Budget Planner
+### Budget Planner
 
 1. Set monthly budget by entering the required details
 2. Click "Add" button to save 
@@ -75,6 +76,21 @@ The project relies on JSON files to store the data
   (1_Transactions.py)
 - budget.json - This file stores the entries on allocated money for different types of expenditure 
   which the users enters from Budget Planner page(2_Budget_Planner.py)
+
+## Installation Instructions
+
+### Pycharm 
+
+1. git clone https://github.com/Himaya-2005/Final_Assignment.git   # Clone the repository
+2. pip install -r requirements.txt   # Install the required the packages
+3. streamlit run Dashboard.py        # Run the application using STREAMLIT
+
+### Windows Powershell
+
+1. python -m venv .venv    # Create a virtual environment
+2. .venv\Scripts\activate.bat  # Activate the python environment
+3. pip install -r requirements.txt   # Install all the required packages
+4. python -m streamlit run Dashboard.py    # Run the application in streamlit
 
 ## Author 
 Himaya Akarsha Saparamadu
