@@ -14,3 +14,8 @@ My Finance Manager is a GUI-based application that helps users to manage their d
 | Technology | Purpose
 |------------|----------|
 | Python | Main Programming Language
+|Streamlit|Graphical User Interface(GUI) Application|
+|Pandas|Data Storage|
+|Matplotlib|Data Visualisation|
+|Seaborn|Color Palette For Data Visualisation|
+|JSON|Data Storage|
