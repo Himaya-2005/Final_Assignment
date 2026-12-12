@@ -22,6 +22,26 @@ My Finance Manager is a GUI-based application that helps users to manage their d
 
 ## Project Structure
 
+```text
+Final_Assignment
+│
+├── Dashboard.py
+├── README.md
+├── requirements.txt
+│
+├── data
+│   ├── transactions.json
+│   ├── budget.json
+│   └── budget_tracker.json
+│
+├── pages
+│   ├── 1_Transactions.py
+│   └── 2_Budget_Planner.py
+│
+└── .streamlit
+    └── config.toml
+```
+
 ## Usage Instructions 
 
 Dashboard
@@ -59,5 +79,4 @@ The project relies on JSON files to store the data
 ## Author 
 Himaya Akarsha Saparamadu
 
-## This project was created as the final assignment of Software Development Tools and 
-## Introduction To Programming courses.
+This project was created as the final assignment of Software Development Tools and Introduction To Programming courses.
