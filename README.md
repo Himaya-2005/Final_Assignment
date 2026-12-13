@@ -92,6 +92,12 @@ The project relies on JSON files to store the data
 3. pip install -r requirements.txt   # Install all the required packages
 4. python -m streamlit run Dashboard.py    # Run the application in streamlit
 
+## AI use
+
+During the process of creating this project, Microsoft Copilat was used to understand how certain technologies would be 
+used in the project and how they can enhance the accuracy of the code. In addition, AI was used to solve coding errors 
+in order to successfully operate the application.
+
 ## Author 
 Himaya Akarsha Saparamadu
 
