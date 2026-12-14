@@ -56,7 +56,7 @@ with col3:
         income_data = transactions[transactions["Transaction Type"] == "Income"]
         # Group the income transactions based on their categories
         income_categories = income_data.groupby("Category")["Amount"].sum()
-        # Get the category names
+        # Get the category index
         income_labels = income_categories.index
         # Get the amounts of the categories
         income_amounts = income_categories.values
